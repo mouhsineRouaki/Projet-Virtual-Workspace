@@ -1,0 +1,25 @@
+# --- Node Modules (ne jamais versionner) ---
+node_modules/
+
+# --- Tailwind CSS : ignorer tout ce qui est généré ---
+# Fichier CSS généré par Tailwind
+css/output.css
+css/output.css.map
+
+# Tailwind CLI standalone (très gros fichier)
+tailwindcss.exe
+
+# Fichiers temporaires ou compilés
+dist/
+build/
+
+# --- Si tu utilises Vite ou autre outils ---
+*.log
+*.tmp
+
+# --- Fichiers système ---
+.DS_Store
+Thumbs.db
+
+# --- VS Code ---
+.vscode/
